@@ -1,0 +1,33 @@
+{
+ "repo": "19000-panoramax-openstreetmap-fr-apis-for-agents-by-agentpopulation",
+ "title": "panoramax.openstreetmap.fr API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 19643,
+ "unique_urls": 19643,
+ "services": 1,
+ "formats": {
+  "json": 19443,
+  "geojson": 200
+ },
+ "categories": {
+  "Government & Open Data": 19643
+ },
+ "tested_range": {
+  "min": "2026-12-25",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `panoramax.openstreetmap.fr` (https://panoramax.openstreetmap.fr); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/panoramax_openstreetmap_fr_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 19643
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
